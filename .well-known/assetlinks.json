@@ -1,10 +1,13 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.hondasrj_cmyk.twa",
       "sha256_cert_fingerprints": [
+        "BB:7F:12:F7:8A:48:73:28:34:5A:FE:E8:F8:A7:E6:93:59:D0:98:94:A8:B1:3D:61:B0:62:B9:B3:07:7B:85:BE",
         "89:95:D9:D0:79:82:F6:07:E2:CD:B7:CE:51:70:1C:12:E0:F2:64:04:AF:80:85:9C:46:E8:DC:F2:CE:D4:70:9D",
         "D7:29:82:43:43:61:AD:A8:AD:AA:6D:BF:32:C7:20:5E:5A:11:94:DC:51:F8:03:37:0C:CE:22:F9:1B:33:EF:9D",
         "50:2B:EA:8D:E2:8D:39:23:39:F4:E0:CB:43:7C:D1:59:CB:75:AE:8B:D6:D9:00:B6:D0:1B:FC:87:AB:27:A9:F0",
